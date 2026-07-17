@@ -1,0 +1,21 @@
+README.md
+  s_8059248aad77cc::t_987a84023fb3e9 3,5,7-8,10,12-14
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.10",
+  "base_commit_sha": "95e9924b8c90de5342e1c9501027a257ace3d638",
+  "prompts": {},
+  "sessions": {
+    "s_8059248aad77cc": {
+      "agent_id": {
+        "tool": "cursor",
+        "id": "55689774-8627-41bd-bfb7-1816cc9be072",
+        "model": "unknown"
+      },
+      "human_author": "xiayinchang <xiayinchang@bytedance.com>"
+    }
+  },
+  "attestation_metadata": {},
+  "remote_transcripts": {}
+}
