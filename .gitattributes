@@ -1,4 +1,1 @@
-# Why: GitHub always adds "Source code (zip/tar.gz)" on every Release. This
-# repo only hosts install binaries; export-ignore empties those auto archives
-# so they cannot leak README/docs as if they were the Orca app source tree.
 * export-ignore
